@@ -1,6 +1,8 @@
 # BikeCast
 
-**Henry Le · Python · Gradient boosting · Forecasting**  
+**Project owner · [Henry Le](https://github.com/henryledsai)**
+
+Python · Gradient boosting · Forecasting
 [Open the dashboard](https://henryledsai.github.io/BikeCast/) · [Metrics](reports/metrics.json) · [Analysis](python/analysis.py) · [Mobile view](reports/390.png)
 
 How much does a better demand forecast help when shortage and excess capacity have different costs?
