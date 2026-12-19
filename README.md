@@ -1,13 +1,23 @@
 # BikeCast
 
 **Henry Le · Python · Gradient boosting · Forecasting**  
-[Open the dashboard](https://henryledsai.github.io/BikeCast/) · [Metrics](reports/metrics.json) · [Analysis](src/analysis.py) · [Mobile view](reports/390.png)
+[Open the dashboard](https://henryledsai.github.io/BikeCast/) · [Metrics](reports/metrics.json) · [Analysis](python/analysis.py) · [Mobile view](reports/390.png)
 
 How much does a better demand forecast help when shortage and excess capacity have different costs?
 
 Dự báo nhu cầu thuê xe 24 giờ tới. So sánh mô hình với cùng giờ tuần trước và khám phá chi phí giả định khi dự báo thừa hoặc thiếu.
 
 [![BikeCast dashboard](docs/cover.png)](https://henryledsai.github.io/BikeCast/)
+
+## Research notebook
+
+[Explore the executed notebook](notebooks/study.ipynb) · [SQL](sql/) · [Dashboard source](frontend/)
+
+![Evaluation and error analysis](reports/figures/evaluation.png)
+
+Open the notebook on GitHub to inspect the outputs. To reproduce it locally, use the Python environment below, install `pip install -r notebooks/requirements.txt`, then run `jupyter lab notebooks/study.ipynb` from the repository root.
+
+The Python modules live in `python/`. The pipeline assembles the HTML in `docs/` from the editable frontend and analysis results. Only the generated HTML is excluded from language counts.
 
 ## Findings
 
@@ -54,4 +64,4 @@ For optional browser tests, install Node.js 20+, run `npm install --no-save play
 
 [H. Fanaee-T, UCI Bike Sharing](https://doi.org/10.24432/C5W894), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Derived forecasts. Rentals measure realized demand and do not identify stockouts or individual station inventory.
 
-Versions, input hashes and sources are in [requirements.txt](requirements.txt) and [project.json](project.json). Typography uses [Manrope](web/manrope.txt).
+Versions, input hashes and sources are in [requirements.txt](requirements.txt) and [project.json](project.json). Typography uses [Manrope](frontend/manrope.txt).
