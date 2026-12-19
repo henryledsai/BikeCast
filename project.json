@@ -1,0 +1,16 @@
+{
+  "name": "BikeCast",
+  "description": "Day-ahead hourly bike demand forecasting, quantile bands and capacity trade-offs.",
+  "source": "Fanaee-T \u00b7 UCI Bike Sharing \u00b7 CC BY 4.0",
+  "color": "#1957bc",
+  "logo": "M5 22L13 12L20 19L30 8M23 8H30V15M7 28H29",
+  "sources": {
+    "bike.zip": {
+      "url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+      "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+      "optional": false
+    }
+  },
+  "source_date_utc": "2026-12-19",
+  "seed": 42
+}
